@@ -1,0 +1,549 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    background: #62b1d1;
+    background-image: url(bgimg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:100vh;
+    width: 100%;
+}
+
+.header-container
+{
+    display: flex;
+    position: relative;
+}
+
+.nav-container
+{
+    display: flex;
+    position: fixed;
+    background-color:#00112a;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-content: center;
+    width:11%;
+    height:100%;
+}
+
+.name h2
+{
+    color: whitesmoke;
+    display: flex;
+    flex-wrap: nowrap;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size:large;
+    /*border: 2px solid white;*/
+   
+}
+
+.menu
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top:50%;
+    transform: translate(50%,-50%);
+    height:40vh;
+}
+
+.menu a
+{
+    text-decoration: none;
+    color: white;
+    font-size: medium;
+}
+
+.menu a:hover
+{
+    background-color:#093057;
+    box-shadow: 2px 2px #98d5e6;
+
+}
+
+.sociallinks
+{
+    display: flex;
+    color: whitesmoke;
+    position: absolute;
+    align-items: center;
+    font-size: x-small;
+    bottom:0%;
+    transform: translate(0,-80%);
+    /*border: 2px solid white;*/
+    align-content: center;
+}
+
+.main-container
+{
+    display: block;
+    /*border: 2px solid red;*/
+}
+
+.aboutmelogo
+{
+    display: block;
+    position: absolute;
+    top:0;
+    left:30vh;
+}
+
+.aboutmeimg 
+{
+    opacity: 0.2;
+}
+
+.aboutmelogo h1
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 1000;
+    animation:name 5s infinite linear; 
+}
+
+@keyframes name 
+{
+    0%{
+        opacity: 0.1;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    75%{
+        opacity: 0.75;
+    }
+    100%{
+        opacity: 1;
+    }
+    
+}
+
+.mypic
+{
+    margin-top: 10px;
+    border:5px solid #00112a;
+    border-radius: 50%;
+}
+
+.section-container
+{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    /*border: 3px solid red;*/
+    position:absolute;
+    top:50%;
+    transform: translate(70%, 50%);
+    gap:3px;
+}
+
+.section-container div
+{
+    height: 200px;
+    width:250px;
+    /*border: 3px solid red;*/
+    display: flex;
+    flex-direction: column;
+    color: beige;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+
+.section-container div:hover
+{
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+.section-container div:nth-child(4)
+{
+    grid-column: span 2;
+    width: 500px;
+}
+
+#about p,#exp p,#projects p,#skills p,#gallery p
+{
+    color:black;
+    font-weight: 900;
+}
+
+#about
+{
+    background-image: url('aboutmeimg.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+
+#exp
+{
+    background-image: url('experienceimg.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+
+#projects
+{
+    background-image: url('projectimg.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+
+#skills
+{
+    background-image: url('skillimg.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+
+#gallery
+{
+    background-image: url('galleryimg.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+
+/*.section-container h2, .section-container p
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}*/
+
+.button-container
+{
+    display: flex;
+    position: fixed;
+    width:12%;
+    top: 10px;
+    right: 10px;
+    z-index: 99;
+    justify-content: space-between;
+}
+
+.button-container button
+{
+    color: white;
+    display: fixed;
+    background:transparent;
+    width:100px;
+    height: 50px;
+    border-radius: 20px;
+    cursor:pointer;
+}
+
+.button-container img
+{
+    display: fixed;
+    background:transparent;
+    width:50px;
+    height: 50px;
+    right: 0;
+}
+
+.button-container button:hover
+{
+    background-color: black;
+    border-radius: 20px;
+}
+
+.toolmenu
+{
+    list-style: none;
+    display: flex;
+}
+
+.toolmenu li
+{
+    position: relative;
+}
+
+.toolmenu li a
+{
+    display:block;
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+    color: #00112a;
+}
+
+.toolmenu li img:hover
+{
+    opacity: 0.5;
+}
+
+.toolmenuitems
+{
+    list-style: none;
+    display: none;
+    position: absolute;
+    text-decoration: none;
+}
+
+.toolmenuitems li a
+{
+    background-color: aliceblue;
+    text-decoration: none;
+}
+
+.toolmenuitems li a:hover
+{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    text-decoration: none;
+    
+}
+
+.toolmenu li:hover .toolmenuitems
+{
+    display: block;
+}
+
+.footer-container div
+{
+    background-color: #093057;
+    color: azure;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    border: 2px solid black;
+}
+
+body:has(.about:hover) #about {
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+body:has(.exp:hover) #exp {
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+body:has(.projects:hover) #projects {
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+body:has(.skills:hover) #skills {
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+body:has(.gallery:hover) #gallery {
+    opacity: 0.8;
+    transform: scale(1.5); 
+}
+
+.content-container
+{
+    background: linear-gradient(90deg,#bfe1eb 0%, #62b1d1 150%);
+    display:flex;
+    flex-direction: column;
+    margin-top: 50%;
+    margin-left: 11%;
+}
+
+.content-container p, ul
+{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-style: normal;
+    font-size: large;
+    font-variation-settings:"wdth" 100;
+}
+
+#aboutmecontent
+{
+    border:2px solid #093057;
+}
+#aboutmecontent p
+{
+    text-indent: 30px;
+    height: 200px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+#expcontent
+{
+    display: block;
+    border:2px solid #093057;
+}
+
+#expcontent p
+{
+    display:flex;
+    margin-top: 60px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    flex-direction: row;
+    flex-wrap:wrap;
+    border:4px solid #093057;
+    width:30%;
+    justify-content: space-evenly;
+    align-content: center;
+    background-color: #62b1d1;
+    border-radius: 80px 80px 80px 80px;
+}
+
+#expcontent p:hover
+{
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+#skillscontent
+{
+    height: 300%;
+    width: 100%;
+    display: grid;
+    position: relative;
+    border:2px solid #093057;
+
+}
+
+.skillspart
+{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width:40%;
+    height:50vh;
+
+}
+
+.skillspart div{
+    height: 15vh;
+}
+
+.card
+{
+    border-radius: 30px;
+    min-height: 50px;
+    min-width: 80px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.card:nth-child(odd)
+{
+    background:linear-gradient(-229deg, rgb(200, 219, 226), rgb(55, 119, 126));
+}
+
+.card:nth-child(even)
+{
+    background:linear-gradient(-229deg, rgb(28, 106, 132), rgb(206, 222, 227));
+}
+
+#projectscontent
+{
+    display: block;
+    border:2px solid #093057;
+}
+
+.projectstable
+{
+    border:2px dashed black;
+    height: 200px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.projectstable table,tr,th,td
+{
+    border: 4px solid grey;
+    border-collapse:collapse ;
+    border-style: groove;
+    margin: 0px;
+}
+
+#gallerycontent
+{
+    border:2px solid black;
+    height: 300px;
+}
+
+#gallerycontent div
+{
+    display:flex;
+    position: absolute;
+    height: 200px;
+    width: 25%;
+    background-color:#62b1d1;
+    border: 2px solid black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+    margin-left: 300px;
+    margin-top: 20px;
+    animation: images 30s infinite linear; 
+}
+
+@keyframes images 
+{
+    0%{
+       background-image: url('cts.jpg');
+       background-repeat: no-repeat; 
+       background-size: cover;
+    }
+    20%{
+        background-image: url('cts1.jpg'); 
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    40%{
+        background-image: url('azentio.jpg');
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    60%{
+        background-image: url('azentio1.jpg');
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    80%
+    {
+        background-image: url('conneqt.jpg');
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    100%
+    {
+        background-image: url('cts.jpg');
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    
+}
+
+.verticalbarimg
+{
+    display: flex;
+    position: absolute;
+    margin-top:0;
+    margin-left:76%;
+    border: 2px solid black;
+    height: 200px;
+    
+}
+
+.verticalbarimg img
+{
+    background-repeat: no-repeat;
+    background-size:cover;
+    
+}

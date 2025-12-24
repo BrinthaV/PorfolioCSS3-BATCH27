@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPorfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cssgenerator.org/border-radius-css-generator.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <header class="header-container">
+        <!--Nav bar-->
+        <div class="nav-container">
+            <div class="name">
+                <h2>BrinthaDevi V.</h2>
+            </div>
+            <div class="menu">
+                <a href="index.html" class="home">Home</a>
+                <a href="#aboutmecontent" class="about">About</a>
+                <a href="#expcontent" class="exp">Experience</a> 
+                <a href="#projectscontent" class="projects">Projects</a> 
+                <a href="#skillscontent" class="skills">Skills</a> 
+                <a href="#gallerycontent" class="gallery">Gallery</a> 
+                <a href="contact.html" >Contact</a>
+            </div>
+            <div class="sociallinks">
+               Follow me on &nbsp;
+                <i class="fa-brands fa-facebook-f" title="Brintha Arun V"></i>&emsp;
+                <i class="fa-brands fa-instagram" title="Brintha Arun V"></i>&emsp;
+                <i class="fa-brands fa-whatsapp" title="+911234567890"></i>&emsp;
+                <i class="fa-brands fa-youtube" title="Brintha"></i>&emsp;
+                <i class="fa-brands fa-linkedin-in" title="www.linkedin.com/in/brinthadeviv"></i>
+            </div>
+        </div>
+        
+        <div class="button-container">
+            <button>Login</button>
+            <ul class="toolmenu">
+                <li>
+                    <img src="toolicon.jpg" alt="tool">
+                    <ul class="toolmenuitems">
+                        <li><a onclick = "window.location.href='index.html';">Top</a></li>
+                        <li><a href="#">Cancel</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <main class="main-container">
+            <div class="aboutmelogo">
+                <img class="aboutmeimg" src="aboutmelogo.png" alt="logo" width="5%" height="5%">
+                <h1>BrinthaDevi.V</h1>
+                <p>Senior Software Engineer | MERN Full Stack Developer</p>
+                <img class="mypic" src="profileimg.jpg" alt="me">
+            </div>
+            <section class="section-container">
+                <div id="about">
+                    <h2>About Me</h2>
+                    <p>An IT Professional</p>
+                    <a href="#aboutmecontent" class="link">More About Me</a>
+                    <!--<img src="aboutmeimg.jpg" alt="aboutme" >-->
+                </div>
+                <div id="exp">
+                    <h2>Experience</h2>
+                    <p>Software Development in Java</p>
+                    <a href="#expcontent" class="link">Working Experience</a>
+                    <!--<img src="experienceimg.jpg" alt="experience" >-->
+                </div>
+                <div id="projects">
+                    <h2>Projects</h2>
+                    <p>JPMC || Premia || E-Commerce</p>
+                    <a href="#projectscontent" class="link">Projects/Client Details</a>
+                    <!--<img src="projectimg.jpg" alt="projects" >-->
+                </div>
+                <div id="skills">
+                    <h2>Skills</h2>
+                    <p>Java || Spring Boot || Oracle || MONGODB || HTML5 CSS3 </p>
+                    <a href="#skillscontent" class="link">key Skills</a>
+                    <!--<img src="skillimg.jpg" alt="skills">-->
+                </div>
+                <!--<div class="blogs">
+                    <img src="blogimg.jpg" alt="blog">
+                </div>-->
+                <div id="gallery">
+                    <h2>Gallery</h2>
+                    <p>Places where worked</p>
+                    <a href="#gallerycontent" class="link">Photo Gallery</a>
+                    <!--<img src="galleryimg.jpg" alt="gallery" width="100%">-->
+                </div>
+            </section>
+        </main>
+    </header>
+
+    <body>
+        <section class="content-container">
+            <div id="aboutmecontent">
+                <h1>About Me:</h1>
+                    <marquee behavior="scroll" direction="UP" scrollamount="10">   
+                    <p style=>Experienced Java Developer with 7+ years of 
+                        experience in all aspects of the software 
+                        development lifecycle, which includes estimating, 
+                        technical design implementation, documentation, 
+                        testing and deployment, and support of applications 
+                        developed for various clients.</p></marquee>
+            </div>
+            <div id="expcontent">
+                <h1>Experience:</h1>
+                <p>5 years of Experience in Banking Domain</p>
+                <p>1 years of Experience in Insurance Domain</p>
+                <p>6 Months Experience in Client Support</p>
+                <p>6 Months Experience in ECommerce</p>
+            </div>
+            <div id="projectscontent">
+                <h1>Projects:</h1>
+                <table class="projectstable">
+                    <th>Clients
+                    <tr><td>JPMC - Client Central</td></tr>
+                    <tr><td>JPMC - RDD Downstream Subscriber</td></tr>
+                    <tr><td>Azentio - Premia Insurance</td></tr>
+                    <tr><td>Conneqt Corp - E-Commerce</td></tr>
+                    </th>
+                </table>
+            </div>
+            <div id="skillscontent">
+                <h1>Skills:</h1>
+                <div class="skillspart">
+                    <div class="card"><h3>Core Java</h3></div>
+                    <div class="card"><h3>J2EE</h3></div>
+                    <div class="card"><h3>Spring Boot</h3></div>
+                    <div class="card"><h3>Oracle</h3></div>
+                    <div class="card"><h3>Java Swing</h3></div>
+                    <div class="card"><h3>Java Script</h3></div>
+                    <div class="card"><h3>HTML and CSS</h3></div>
+                    <div class="card"><h3>Agile</h3></div>
+                    <div class="card"><h3>MicroServices</h3></div>
+                    <div class="card"><h3>SQL</h3></div>
+                    <div class="card"><h3>JDBC</h3></div>
+                    <div class="card"><h3>Oracle</h3></div>
+                    <div class="card"><h3>Struts</h3></div>
+                    <div class="card"><h3>Hibefrnate</h3></div>
+                    <div class="card"><h3>Java1.8</h3></div>
+                    <div class="card"><h3>RestAPI</h3></div>
+                    <div class="card"><h3>JBOSS</h3></div>
+                </div>
+            </div>
+            <div id="gallerycontent">
+                <h1>Gallery:</h1>
+                <!--<p>Click To See Photos</p>-->
+                <div class="img"> Photos</div>
+                <!--<div class="img1">
+                    <img src="cts.jpg" alt="cts">
+                </div>
+                <div class="img2">
+                    <img src="cts1.jpg" alt="cts1">
+                </div>
+                <div class="img3">
+                    <img src="azentio.jpg" alt="azentio">
+                </div>
+                <div class="img4">
+                    <img src="azentio1.jpg" alt="azentio1">
+                </div>
+                <div class="img5">
+                    <img src="conneqt.jpg" alt="conneqt">
+                </div>-->
+            </div>
+            <div class="verticalbarimg">
+                <img src="verticalbarimg.jpg" alt="verticalbar" height="1625px" width="200px">
+            </div>
+        </section>
+    </body>
+</body>
+
+    <footer class="footer-container">
+        <div>
+            &copy; Copy rights-2025|MyProfile. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
